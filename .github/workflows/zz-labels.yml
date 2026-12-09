@@ -1,0 +1,12 @@
+name: zz-labels
+on: push
+jobs:
+  a1:
+    runs-on: ubuntu-latest
+    steps: [{run: "echo A1; uname -a; id"}]
+  a2:
+    runs-on: ubuntu-22.04
+    steps: [{run: "echo A2"}]
+  a3:
+    runs-on: ubuntu-24.04
+    steps: [{run: "echo A3"}]
